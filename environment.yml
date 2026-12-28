@@ -1,0 +1,22 @@
+name: bss-mapper
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - nibabel=5.3.2
+  - pandas=2.2.2
+  - pytest=7.4.4
+  - matplotlib=3.9.2
+  - statsmodels=0.14.2
+  - scikit-learn=1.5.1
+  - numba=0.61.2
+  - seaborn=0.13.2
+  - h5py=3.16.0
+  - joblib
+  - pip
+  - pip:
+      - -e .
+  # Optional: install only when a compatible CUDA setup is available.
+  # - cupy=13.3.0

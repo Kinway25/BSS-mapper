@@ -1,0 +1,65 @@
+{
+  "recordings_file": "recordings_table_JD.csv",
+  "dataset_folder": "/path2leaddbs_folder",
+  "signal_params": {
+    "signal_type": "beta_norm",
+    "use_artificial_signal": false,
+    "source_model": "midline",
+    "recording_types": [
+      "all"
+    ]
+  },
+  "processing": {
+    "GPU_processing": false,
+    "GPU_predictions": false
+  },
+  "stat_params": {
+    "test_type": "Correlation",
+    "test_against": "Pearson",
+    "corr_type_per_lead": "Spearman",
+    "stat. correction": false,
+    "alpha": 0.05,
+    "random_effect": false,
+    "skip_untested_pairs": false	
+  },
+  "region_of_interest": {
+    "resolution": 0.75,
+    "dimensions": [
+        25.0,
+        25.0,
+        25.0
+    ],  
+    "ROI_center": [
+        12.7335, 
+        -11.1782, 
+        -5.8876
+    ],
+    "auto_ROI": true
+  },
+  "threshold_factor": 0.0,
+  "Nmap_thresholding": {
+    "weightThreshold": 0.1,
+    "NmapThreshold": 0.0,
+    "overlapThreshold": 0.9,
+    "excludeUncoveredRecordings": false
+  },
+  "recording_fields": {
+    "useDistanceApproximation": true,
+    "template_RF_nii": "all_analyzed_space_0.1_0.0.nii",
+    "sEEG_RF_pipeline": false,
+    "BIDS_format": false,
+    "export_RFs": true,
+    "recording_range": null,
+    "export_weighted_maps": false,
+    "export_stat_maps": false,
+    "ref_voxel_range": null
+  },
+  "postprocessing": {
+    "plot_result": true,
+    "compute_stat_map_peak": false,
+    "seed_stat_map":false,
+    "seed_file": "STN_motor.nii.gz",
+    "seeded_map_file": "Stat_map_ref_to_STN_motor.nii.gz"
+  },
+  "solve_mono_model": false
+}

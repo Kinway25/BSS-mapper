@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Numba on-disk cache
+*.nbi
+*.nbc
+
+# Tooling
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Pipeline outputs written to the working directory
+mapping_results_*/
+*.nii
+*.nii.gz
+*.npy
+
+# ROI templates of the example study models are inputs, not outputs
+!tests/data/Butenko_et_al_2026/*/*.nii
